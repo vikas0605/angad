@@ -1,0 +1,15 @@
+[project]
+name = "angad"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=1.0.2",
+    "langchain-azure-ai>=1.0.0",
+    "langchain-google-genai>=3.0.0",
+    "langchain-ollama>=1.0.0",
+    "langchain-openai>=1.0.1",
+    "langgraph>=1.0.1",
+    "python-dotenv>=1.2.1",
+]
